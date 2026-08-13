@@ -44,7 +44,7 @@ flowchart LR
   </tr>
   <tr>
     <td align="center">目标驱动的对话工作区与快捷任务</td>
-    <td align="center">查看协作代理、进度和执行结果</td>
+    <td align="center">查看协作子agent、进度和执行结果</td>
     <td align="center">统一管理任务、文件与运行状态</td>
   </tr>
 </table>
